@@ -17,11 +17,19 @@ const Homepage = () => {
             animate="animate"
             exit="exit"
         >
+
+            <h1>
+                EU SOU NATASHA, E ISSO É SOMENTE UM TESTE PARA AULA DE GIT E GITHUB
+            </h1>
+
             <Banner />
+
             {rows && rows.map(props => (
                 <Row key={props.id} {...props} />
             ))}
+
             <Credits />
+
         </motion.div>
     )
 }
